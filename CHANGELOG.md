@@ -19,6 +19,9 @@ Description : Added missing ObjectProperty occursAt with (correct) Domain: Templ
 #### Property
 - #certiferReference -> #certifierReference
 
+### Added
+
+- prefix: geo -> https://purl.org/geojson/vocab#
 
 ## [2.0.0] - 2026-02-10
 
