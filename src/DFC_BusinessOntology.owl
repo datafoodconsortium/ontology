@@ -9,6 +9,7 @@
     <Prefix name="" IRI="http://w3id.org/dfc/ontology/src/DFC_BusinessOntology.owl"/>
     <Prefix name="cc" IRI="http://creativecommons.org/ns#"/>
     <Prefix name="dc" IRI="http://purl.org/dc/elements/1.1/"/>
+    <Prefix name="geo" IRI="https://purl.org/geojson/vocab#"/>
     <Prefix name="owl" IRI="http://www.w3.org/2002/07/owl#"/>
     <Prefix name="rdf" IRI="http://www.w3.org/1999/02/22-rdf-syntax-ns#"/>
     <Prefix name="xml" IRI="http://www.w3.org/XML/1998/namespace"/>
@@ -140,16 +141,16 @@
         <Class abbreviatedIRI="foaf:Person"/>
     </Declaration>
     <Declaration>
-        <Class IRI="https://purl.org/geojson/vocab#Feature"/>
+        <Class abbreviatedIRI="geo:Feature"/>
     </Declaration>
     <Declaration>
-        <Class IRI="https://purl.org/geojson/vocab#Geometry"/>
+        <Class abbreviatedIRI="geo:Geometry"/>
     </Declaration>
     <Declaration>
-        <Class IRI="https://purl.org/geojson/vocab#Polygon"/>
+        <Class abbreviatedIRI="geo:Polygon"/>
     </Declaration>
     <Declaration>
-        <Class IRI="https://purl.org/geojson/vocab#Properties"/>
+        <Class abbreviatedIRI="geo:Properties"/>
     </Declaration>
     <Declaration>
         <Class IRI="https://schema.org/OpeningHoursSpecification"/>
@@ -398,10 +399,10 @@
         <ObjectProperty abbreviatedIRI="skos:narrower"/>
     </Declaration>
     <Declaration>
-        <ObjectProperty IRI="https://purl.org/geojson/vocab#geometry"/>
+        <ObjectProperty abbreviatedIRI="geo:geometry"/>
     </Declaration>
     <Declaration>
-        <ObjectProperty IRI="https://purl.org/geojson/vocab#properties"/>
+        <ObjectProperty abbreviatedIRI="geo:properties"/>
     </Declaration>
     <Declaration>
         <ObjectProperty IRI="#DFC_BusinessOntology_ObjectProperty"/>
@@ -758,6 +759,9 @@
         <ObjectProperty IRI="#objectOf"/>
     </Declaration>
     <Declaration>
+        <ObjectProperty IRI="#occursAt"/>
+    </Declaration>
+    <Declaration>
         <ObjectProperty IRI="#offeredThrough"/>
     </Declaration>
     <Declaration>
@@ -920,9 +924,6 @@
         <ObjectProperty IRI="#uses"/>
     </Declaration>
     <Declaration>
-        <ObjectProperty IRI="#occursAt"/>
-    </Declaration>
-    <Declaration>
         <DataProperty IRI="http://www.w3.org/2002/12/cal/icaltzd#byday"/>
     </Declaration>
     <Declaration>
@@ -941,7 +942,7 @@
         <DataProperty IRI="http://www.w3.org/2002/12/cal/icaltzd#interval"/>
     </Declaration>
     <Declaration>
-        <DataProperty IRI="https://purl.org/geojson/vocab#coordinates"/>
+        <DataProperty abbreviatedIRI="geo:coordinates"/>
     </Declaration>
     <Declaration>
         <DataProperty IRI="https://schema.org/dayOfWeek"/>
@@ -986,10 +987,10 @@
         <DataProperty IRI="#brand"/>
     </Declaration>
     <Declaration>
-        <DataProperty IRI="#certifierReference"/>
+        <DataProperty IRI="#certificationScore"/>
     </Declaration>
     <Declaration>
-        <DataProperty IRI="#certificationScore"/>
+        <DataProperty IRI="#certifierReference"/>
     </Declaration>
     <Declaration>
         <DataProperty IRI="#city"/>
@@ -2017,6 +2018,249 @@
     <Declaration>
         <Datatype IRI="https://schema.org/DayOfWeek"/>
     </Declaration>
+    <Declaration>
+        <NamedIndividual abbreviatedIRI="dfc-f:Leicestershire"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual abbreviatedIRI="dfc-f:Somerset"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual abbreviatedIRI="dfc-f:Surrey"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual abbreviatedIRI="dfc-f:WestSussex"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual abbreviatedIRI="dfc-f:Norfolk"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual abbreviatedIRI="dfc-f:Suffolk"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual abbreviatedIRI="dfc-f:DumfriesAndGalloway"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual abbreviatedIRI="dfc-f:EnglandSE"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual abbreviatedIRI="dfc-f:Berkshire"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual abbreviatedIRI="dfc-f:WestYorks"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual abbreviatedIRI="dfc-f:EnglandSW"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual abbreviatedIRI="dfc-f:Devon"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual abbreviatedIRI="dfc-f:WestMidlandsConurbation"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual abbreviatedIRI="dfc-f:CountyDurham"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual abbreviatedIRI="dfc-f:Hampshire"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual abbreviatedIRI="dfc-f:Gloucestershire"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual abbreviatedIRI="dfc-f:Rutland"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual abbreviatedIRI="dfc-f:YorkshireHumber"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual abbreviatedIRI="dfc-f:Cornwall"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual abbreviatedIRI="dfc-f:Dorset"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual abbreviatedIRI="dfc-f:SWScotland"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual abbreviatedIRI="dfc-f:OrganicAB"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual abbreviatedIRI="dfc-f:Cumbria"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual abbreviatedIRI="dfc-f:IsleOfWight"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual abbreviatedIRI="dfc-f:Lothian"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual abbreviatedIRI="dfc-f:EnglandE"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual abbreviatedIRI="dfc-f:Renfrewshire"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual abbreviatedIRI="dfc-f:EnglandNE"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual abbreviatedIRI="dfc-f:Warwickshire"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual abbreviatedIRI="dfc-f:IGPEU"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual abbreviatedIRI="dfc-f:WestMidlands"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual abbreviatedIRI="dfc-f:Bedfordshire"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual abbreviatedIRI="dfc-f:SouthYorks"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual abbreviatedIRI="dfc-f:EnglandNW"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual abbreviatedIRI="dfc-f:Nottinghamshire"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual abbreviatedIRI="dfc-f:Lincolnshire"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual abbreviatedIRI="dfc-f:RedLabelFR"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual abbreviatedIRI="dfc-f:London"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual abbreviatedIRI="dfc-f:EastMidlands"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual abbreviatedIRI="dfc-f:Shropshire"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual abbreviatedIRI="dfc-f:AOPEU"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual abbreviatedIRI="dfc-f:Dunbartonshire"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual abbreviatedIRI="dfc-f:Wiltshire"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual abbreviatedIRI="dfc-f:EastSussex"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual abbreviatedIRI="dfc-f:Hertfordshire"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual abbreviatedIRI="dfc-f:DFCProductGlossaryFacet"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual abbreviatedIRI="dfc-f:BleuBlancCoeurFR"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual abbreviatedIRI="dfc-f:Buckinghamshire"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual abbreviatedIRI="dfc-f:MilkFed"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual abbreviatedIRI="dfc-f:Edinburgh"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual abbreviatedIRI="dfc-f:Herefordshire"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual abbreviatedIRI="dfc-f:NEScotland"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual abbreviatedIRI="dfc-f:EasternScotland"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual abbreviatedIRI="dfc-f:Aberdeenshire"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual abbreviatedIRI="dfc-f:Northumberland"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual abbreviatedIRI="dfc-f:Manchester"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual abbreviatedIRI="dfc-f:Cambridgeshire"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual abbreviatedIRI="dfc-f:Merseyside"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual abbreviatedIRI="dfc-f:OrganicBioCoherence"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual abbreviatedIRI="dfc-f:Lancashire"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual abbreviatedIRI="dfc-f:NorthYorks"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual abbreviatedIRI="dfc-f:Lanarkshire"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual abbreviatedIRI="dfc-f:Oxfordshire"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual abbreviatedIRI="dfc-f:Cheshire"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual abbreviatedIRI="dfc-f:EastYorks"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual abbreviatedIRI="dfc-f:OrganicEU"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual abbreviatedIRI="dfc-f:HighlandsAndIslands"/>
+    </Declaration>
+    <Declaration>
+        <AnnotationProperty abbreviatedIRI="skos:exactMatch"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual abbreviatedIRI="dfc-f:Chicken"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual abbreviatedIRI="dfc-f:Kent"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual abbreviatedIRI="dfc-f:Staffordshire"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual abbreviatedIRI="dfc-f:Essex"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual abbreviatedIRI="dfc-f:TyneWear"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual abbreviatedIRI="dfc-f:Worcestershire"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual abbreviatedIRI="dfc-f:Derbyshire"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual abbreviatedIRI="dfc-f:Bristol"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual abbreviatedIRI="dfc-f:Ayrshire"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual abbreviatedIRI="dfc-f:ScottishBorders"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual abbreviatedIRI="dfc-f:PaysansDeNatureFR"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual abbreviatedIRI="dfc-f:AOCFR"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual abbreviatedIRI="dfc-f:Northamptonshire"/>
+    </Declaration>
     <EquivalentClasses>
         <Class IRI="http://www.w3.org/2006/vcard/ns#Agent"/>
         <Class IRI="#Agent"/>
@@ -2034,8 +2278,8 @@
         <Class IRI="#Organization"/>
     </EquivalentClasses>
     <SubClassOf>
-        <Class IRI="https://purl.org/geojson/vocab#Polygon"/>
-        <Class IRI="https://purl.org/geojson/vocab#Geometry"/>
+        <Class abbreviatedIRI="geo:Polygon"/>
+        <Class abbreviatedIRI="geo:Geometry"/>
     </SubClassOf>
     <SubClassOf>
         <Class IRI="#Address"/>
@@ -2973,7 +3217,7 @@
     </SubClassOf>
     <SubClassOf>
         <Class IRI="#Point"/>
-        <Class IRI="https://purl.org/geojson/vocab#Geometry"/>
+        <Class abbreviatedIRI="geo:Geometry"/>
     </SubClassOf>
     <SubClassOf>
         <Class IRI="#Price"/>
@@ -3365,7 +3609,7 @@
         <Class IRI="#DFC_BusinessOntology_Subject"/>
     </SubClassOf>
     <DisjointClasses>
-        <Class IRI="https://purl.org/geojson/vocab#Polygon"/>
+        <Class abbreviatedIRI="geo:Polygon"/>
         <Class IRI="#Point"/>
     </DisjointClasses>
     <DisjointClasses>
@@ -5574,6 +5818,10 @@
         <ObjectProperty IRI="#DFC_BusinessOntology_ObjectProperty"/>
     </SubObjectPropertyOf>
     <SubObjectPropertyOf>
+        <ObjectProperty IRI="#occursAt"/>
+        <ObjectProperty IRI="#DFC_BusinessOntology_ObjectProperty"/>
+    </SubObjectPropertyOf>
+    <SubObjectPropertyOf>
         <ObjectProperty IRI="#offeredThrough"/>
         <ObjectProperty IRI="#DFC_BusinessOntology_ObjectProperty"/>
     </SubObjectPropertyOf>
@@ -5787,10 +6035,6 @@
     </SubObjectPropertyOf>
     <SubObjectPropertyOf>
         <ObjectProperty IRI="#uses"/>
-        <ObjectProperty IRI="#DFC_BusinessOntology_ObjectProperty"/>
-    </SubObjectPropertyOf>
-    <SubObjectPropertyOf>
-        <ObjectProperty IRI="#occursAt"/>
         <ObjectProperty IRI="#DFC_BusinessOntology_ObjectProperty"/>
     </SubObjectPropertyOf>
     <InverseObjectProperties>
@@ -6091,12 +6335,12 @@
         <Class IRI="http://www.w3.org/2002/12/cal/icaltzd#Vevent"/>
     </ObjectPropertyDomain>
     <ObjectPropertyDomain>
-        <ObjectProperty IRI="https://purl.org/geojson/vocab#geometry"/>
-        <Class IRI="https://purl.org/geojson/vocab#Feature"/>
+        <ObjectProperty abbreviatedIRI="geo:geometry"/>
+        <Class abbreviatedIRI="geo:Feature"/>
     </ObjectPropertyDomain>
     <ObjectPropertyDomain>
-        <ObjectProperty IRI="https://purl.org/geojson/vocab#properties"/>
-        <Class IRI="https://purl.org/geojson/vocab#Feature"/>
+        <ObjectProperty abbreviatedIRI="geo:properties"/>
+        <Class abbreviatedIRI="geo:Feature"/>
     </ObjectPropertyDomain>
     <ObjectPropertyDomain>
         <ObjectProperty IRI="#addressOf"/>
@@ -6668,6 +6912,10 @@
         <Class IRI="#SaleSession"/>
     </ObjectPropertyDomain>
     <ObjectPropertyDomain>
+        <ObjectProperty IRI="#occursAt"/>
+        <Class IRI="#TemplateSaleSession"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
         <ObjectProperty IRI="#offeredThrough"/>
         <Class IRI="#CatalogItem"/>
     </ObjectPropertyDomain>
@@ -6906,21 +7154,17 @@
             <Class IRI="#PickupOption"/>
         </ObjectUnionOf>
     </ObjectPropertyDomain>
-    <ObjectPropertyDomain>
-        <ObjectProperty IRI="#occursAt"/>
-        <Class IRI="#TemplateSaleSession"/>
-    </ObjectPropertyDomain>
     <ObjectPropertyRange>
         <ObjectProperty IRI="http://www.w3.org/2002/12/cal/icaltzd#rrule"/>
         <Class IRI="http://www.w3.org/2002/12/cal/icaltzd#Value_RECUR"/>
     </ObjectPropertyRange>
     <ObjectPropertyRange>
-        <ObjectProperty IRI="https://purl.org/geojson/vocab#geometry"/>
-        <Class IRI="https://purl.org/geojson/vocab#Geometry"/>
+        <ObjectProperty abbreviatedIRI="geo:geometry"/>
+        <Class abbreviatedIRI="geo:Geometry"/>
     </ObjectPropertyRange>
     <ObjectPropertyRange>
-        <ObjectProperty IRI="https://purl.org/geojson/vocab#properties"/>
-        <Class IRI="https://purl.org/geojson/vocab#Properties"/>
+        <ObjectProperty abbreviatedIRI="geo:properties"/>
+        <Class abbreviatedIRI="geo:Properties"/>
     </ObjectPropertyRange>
     <ObjectPropertyRange>
         <ObjectProperty IRI="#basedAt"/>
@@ -6988,7 +7232,7 @@
     </ObjectPropertyRange>
     <ObjectPropertyRange>
         <ObjectProperty IRI="#hasGeoJsonFeature"/>
-        <Class IRI="https://purl.org/geojson/vocab#Feature"/>
+        <Class abbreviatedIRI="geo:Feature"/>
     </ObjectPropertyRange>
     <ObjectPropertyRange>
         <ObjectProperty IRI="#hasLabellingDimension"/>
@@ -7121,16 +7365,16 @@
         <Class IRI="https://schema.org/OpeningHoursSpecification"/>
     </ObjectPropertyRange>
     <ObjectPropertyRange>
+        <ObjectProperty IRI="#occursAt"/>
+        <Class IRI="http://www.w3.org/2002/12/cal/icaltzd#Vevent"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
         <ObjectProperty IRI="#pickUp"/>
         <Class IRI="#Shipment"/>
     </ObjectPropertyRange>
     <ObjectPropertyRange>
         <ObjectProperty IRI="#startsAt"/>
         <Class IRI="#PhysicalPlace"/>
-    </ObjectPropertyRange>
-    <ObjectPropertyRange>
-        <ObjectProperty IRI="#occursAt"/>
-        <Class IRI="http://www.w3.org/2002/12/cal/icaltzd#Vevent"/>
     </ObjectPropertyRange>
     <SubDataPropertyOf>
         <DataProperty IRI="#arrivalDate"/>
@@ -7286,8 +7530,8 @@
         <Class IRI="http://www.w3.org/2002/12/cal/icaltzd#Value_RECUR"/>
     </DataPropertyDomain>
     <DataPropertyDomain>
-        <DataProperty IRI="https://purl.org/geojson/vocab#coordinates"/>
-        <Class IRI="https://purl.org/geojson/vocab#Geometry"/>
+        <DataProperty abbreviatedIRI="geo:coordinates"/>
+        <Class abbreviatedIRI="geo:Geometry"/>
     </DataPropertyDomain>
     <DataPropertyDomain>
         <DataProperty IRI="https://schema.org/dayOfWeek"/>
@@ -7353,11 +7597,11 @@
         <Class IRI="#DefinedProduct"/>
     </DataPropertyDomain>
     <DataPropertyDomain>
-        <DataProperty IRI="#certifierReference"/>
+        <DataProperty IRI="#certificationScore"/>
         <Class IRI="#Certification"/>
     </DataPropertyDomain>
     <DataPropertyDomain>
-        <DataProperty IRI="#certificationScore"/>
+        <DataProperty IRI="#certifierReference"/>
         <Class IRI="#Certification"/>
     </DataPropertyDomain>
     <DataPropertyDomain>
@@ -7633,7 +7877,7 @@
         <Datatype abbreviatedIRI="xsd:integer"/>
     </DataPropertyRange>
     <DataPropertyRange>
-        <DataProperty IRI="https://purl.org/geojson/vocab#coordinates"/>
+        <DataProperty abbreviatedIRI="geo:coordinates"/>
         <Datatype abbreviatedIRI="xsd:list"/>
     </DataPropertyRange>
     <DataPropertyRange>
@@ -7693,11 +7937,11 @@
         <Datatype abbreviatedIRI="xsd:string"/>
     </DataPropertyRange>
     <DataPropertyRange>
-        <DataProperty IRI="#certifierReference"/>
+        <DataProperty IRI="#certificationScore"/>
         <Datatype abbreviatedIRI="xsd:string"/>
     </DataPropertyRange>
     <DataPropertyRange>
-        <DataProperty IRI="#certificationScore"/>
+        <DataProperty IRI="#certifierReference"/>
         <Datatype abbreviatedIRI="xsd:string"/>
     </DataPropertyRange>
     <DataPropertyRange>
@@ -10300,16 +10544,6 @@ The Brand of a Product.
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>
-        <IRI>#certifierReference</IRI>
-        <Literal xml:lang="en">certification reference</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
-        <IRI>#certifierReference</IRI>
-        <Literal xml:lang="fr">reference de certification</Literal>
-    </AnnotationAssertion>
-    <AnnotationAssertion>
-        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
         <IRI>#certificateOf</IRI>
         <Literal xml:lang="fr">certificat/label de</Literal>
     </AnnotationAssertion>
@@ -10327,6 +10561,16 @@ The Brand of a Product.
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>
         <IRI>#certificationScore</IRI>
         <Literal xml:lang="fr">score de certificationfr</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#certifierReference</IRI>
+        <Literal xml:lang="en">certification reference</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#certifierReference</IRI>
+        <Literal xml:lang="fr">reference de certification</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>
@@ -12288,13 +12532,13 @@ N.B. This is similar (simplified) functionality to the AsPlannedTransformation l
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>
-        <IRI>#organizationId</IRI>
-        <Literal xml:lang="en">Organization unique ID number</Literal>
+        <IRI>#organizationID</IRI>
+        <Literal xml:lang="fr">n° SIRET</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:label"/>
-        <IRI>#organizationID</IRI>
-        <Literal xml:lang="fr">n° SIRET</Literal>
+        <IRI>#organizationId</IRI>
+        <Literal xml:lang="en">Organization unique ID number</Literal>
     </AnnotationAssertion>
     <AnnotationAssertion>
         <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
@@ -13190,3 +13434,4 @@ The Address the delivery will be/was made to
 
 
 <!-- Generated by the OWL API (version 4.5.29.2024-05-13T12:11:03Z) https://github.com/owlcs/owlapi -->
+
