@@ -39,6 +39,8 @@ Description : Added missing ObjectProperty occursAt with (correct) Domain: Templ
 - prefix: geo -> https://purl.org/geojson/vocab#
 - prefix: dfc, dfc-t, dfc-pt, dfc-v and ontosec - these namespaces were already
   used by the JSON-LD context but were not declared by the ontology itself
+- prefix: vcard -> http://www.w3.org/2006/vcard/ns#, so vCard attributes can be
+  used on Organization, Agent and Person (already declared equivalent classes)
 
 ## [2.0.0] - 2026-02-10
 

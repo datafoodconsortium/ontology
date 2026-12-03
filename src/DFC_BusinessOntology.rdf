@@ -24,7 +24,8 @@
      xmlns:swrlb="http://www.w3.org/2003/11/swrlb#"
      xmlns:terms="http://purl.org/dc/terms/"
      xmlns:protege="http://protege.stanford.edu/plugins/owl/protege#"
-     xmlns:ontosec="http://www.semanticweb.org/ontologies/2008/11/OntologySecurity.owl#">
+     xmlns:ontosec="http://www.semanticweb.org/ontologies/2008/11/OntologySecurity.owl#"
+     xmlns:vcard="http://www.w3.org/2006/vcard/ns#">
     <owl:Ontology rdf:about="https://w3id.org/dfc/ontology/src/DFC_BusinessOntology.owl">
         <owl:imports rdf:resource="http://w3id.org/dfc/ontology/src/DFC_TechnicalOntology.owl"/>
         <owl:imports rdf:resource="http://w3id.org/dfc/taxonomies/facets.rdf"/>

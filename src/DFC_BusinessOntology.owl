@@ -31,6 +31,7 @@
     <Prefix name="terms" IRI="http://purl.org/dc/terms/"/>
     <Prefix name="protege" IRI="http://protege.stanford.edu/plugins/owl/protege#"/>
     <Prefix name="ontosec" IRI="http://www.semanticweb.org/ontologies/2008/11/OntologySecurity.owl#"/>
+    <Prefix name="vcard" IRI="http://www.w3.org/2006/vcard/ns#"/>
     <Import>http://w3id.org/dfc/ontology/src/DFC_TechnicalOntology.owl</Import>
     <Import>http://w3id.org/dfc/taxonomies/facets.rdf</Import>
     <Annotation>

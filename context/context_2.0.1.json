@@ -15,6 +15,7 @@
     	"geo": "https://purl.org/geojson/vocab#",
     	"foaf": "http://xmlns.com/foaf/0.1/",
     	"terms": "http://purl.org/dc/terms/",
+    	"vcard": "http://www.w3.org/2006/vcard/ns#",
 		"dfc-b:DFC_BusinessOntology_ObjectProperty": {
 			"@type": "@id"
 		},

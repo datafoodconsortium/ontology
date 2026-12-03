@@ -25,6 +25,7 @@ BUSINESS_NS = "https://w3id.org/dfc/ontology/v2.0.1/src/DFC_BusinessOntology.owl
 TECHNICAL_NS = "https://w3id.org/dfc/ontology/v2.0.1/src/DFC_TechnicalOntology.owl#"
 DC_NS = "http://purl.org/dc/elements/1.1/"
 ONTOSEC_NS = "http://www.semanticweb.org/ontologies/2008/11/OntologySecurity.owl#"
+VCARD_NS = "http://www.w3.org/2006/vcard/ns#"
 
 # Serialisation-only prefixes that must never leak into the context.
 INTERNAL_PREFIXES = (
@@ -112,6 +113,13 @@ class ContextGeneratorTests(unittest.TestCase):
         context = json.loads(contents)["@context"]
         self.assertIn("ontosec", context)
         self.assertEqual(context["ontosec"], ONTOSEC_NS)
+
+    def test_vcard_alias_is_exposed(self):
+        """vCard attributes must be usable on Organization/Agent/Person."""
+        result, contents = run_generator(RDF)
+        self.assertEqual(result.returncode, 0, result.stderr)
+        context = json.loads(contents)["@context"]
+        self.assertEqual(context["vcard"], VCARD_NS)
 
     def test_internal_prefixes_are_not_exposed(self):
         result, contents = run_generator(RDF)
