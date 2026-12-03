@@ -19,9 +19,26 @@ Description : Added missing ObjectProperty occursAt with (correct) Domain: Templ
 #### Property
 - #certiferReference -> #certifierReference
 
+#### Context
+- `dc` alias corrected to `http://purl.org/dc/elements/1.1/` (was `.../1.1/#`, which
+  minted IRIs such as `.../1.1/#title` instead of the real `.../1.1/title`). `dc`
+  is not used by any context key.
+- `dfc`, `dfc-b` and `dfc-t` aliases now use `https`.
+- Regenerated from the ontology; `cc`, `geo`, `foaf` and `terms` aliases are now
+  emitted. `ontosec` is unchanged - it is kept deliberately for backward
+  compatibility (removing it broke dependent applications in 2023).
+
+#### Scripts
+- `context-generator.py` now derives aliases, versions and object properties from
+  the input RDF instead of hard-coding `w3id.org/dfc/...` values. A namespace
+  that cannot be resolved is an error rather than a silently empty context.
+  Covered by `scripts/test_context_generator.py`.
+
 ### Added
 
 - prefix: geo -> https://purl.org/geojson/vocab#
+- prefix: dfc, dfc-t, dfc-pt, dfc-v and ontosec - these namespaces were already
+  used by the JSON-LD context but were not declared by the ontology itself
 
 ## [2.0.0] - 2026-02-10
 

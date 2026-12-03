@@ -20,12 +20,17 @@
     <Prefix name="skos" IRI="http://www.w3.org/2004/02/skos/core#"/>
     <Prefix name="swrl" IRI="http://www.w3.org/2003/11/swrl#"/>
     <Prefix name="vann" IRI="http://purl.org/vocab/vann/"/>
+    <Prefix name="dfc" IRI="http://w3id.org/dfc/ontology/DFC_FullModel.owl#"/>
     <Prefix name="dfc-b" IRI="http://w3id.org/dfc/ontology/src/DFC_BusinessOntology.owl#"/>
+    <Prefix name="dfc-t" IRI="http://w3id.org/dfc/ontology/src/DFC_TechnicalOntology.owl#"/>
     <Prefix name="dfc-f" IRI="http://w3id.org/dfc/taxonomies/facets.rdf#"/>
     <Prefix name="dfc-m" IRI="http://w3id.org/dfc/taxonomies/measures.rdf#"/>
+    <Prefix name="dfc-pt" IRI="http://w3id.org/dfc/taxonomies/productTypes.rdf#"/>
+    <Prefix name="dfc-v" IRI="http://w3id.org/dfc/taxonomies/vocabulary.rdf#"/>
     <Prefix name="swrlb" IRI="http://www.w3.org/2003/11/swrlb#"/>
     <Prefix name="terms" IRI="http://purl.org/dc/terms/"/>
     <Prefix name="protege" IRI="http://protege.stanford.edu/plugins/owl/protege#"/>
+    <Prefix name="ontosec" IRI="http://www.semanticweb.org/ontologies/2008/11/OntologySecurity.owl#"/>
     <Import>http://w3id.org/dfc/ontology/src/DFC_TechnicalOntology.owl</Import>
     <Import>http://w3id.org/dfc/taxonomies/facets.rdf</Import>
     <Annotation>
