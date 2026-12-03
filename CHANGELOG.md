@@ -41,6 +41,8 @@ Description : Added missing ObjectProperty occursAt with (correct) Domain: Templ
   used by the JSON-LD context but were not declared by the ontology itself
 - prefix: vcard -> http://www.w3.org/2006/vcard/ns#, so vCard attributes can be
   used on Organization, Agent and Person (already declared equivalent classes)
+- prefix: icaltzd -> http://www.w3.org/2002/12/cal/icaltzd#, so calendar events
+  can be expressed without full IRIs (occursAt ranges over icaltzd:Vevent)
 
 ## [2.0.0] - 2026-02-10
 
